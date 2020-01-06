@@ -2,7 +2,7 @@
 
 
 ***
-### **Andrius Korsakas** G00328529@gmit.ie
+### **Andrius Korsakas** 
 
 
 
